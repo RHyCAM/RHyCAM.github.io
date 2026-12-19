@@ -88,10 +88,10 @@ address { font-style: normal; margin-bottom: 1em; }
   display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .04em;
   padding: .2em .65em; border-radius: 999px; background: #E6F1F3; color: var(--storm);
 }
-.tag-award { background: #F6E9DC; color: #7A4B1E; }
-.tag-opportunity, .tag-open { background: #E3F2E7; color: #1E6136; }
+/* News badge colours live in _data/news_categories.yml; these are for the
+   Openings status badges. */
+.tag-open { background: #E3F2E7; color: #1E6136; }
 .tag-not-available { background: #E9ECEF; color: #5A6672; }
-.tag-group-news { background: #ECEEF5; color: #34406B; }
 
 /* ---------- navigation ---------- */
 .site-nav {
@@ -327,7 +327,8 @@ ul.plain li { padding: .35em 0; }
 .news-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: start; }
 .news-list { list-style: none; margin: 0 0 24px; padding: 0; }
 .news-item { padding: 18px 0; border-top: 1px solid var(--line); }
-.news-meta { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; font-size: .85rem; color: var(--ink-2); }
+.news-tags { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.news-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 6px; font-size: .85rem; color: var(--ink-2); }
 .news-text { margin: 0; }
 .openings { background: var(--ocean); color: rgba(255,255,255,.85); border-radius: var(--radius); padding: 30px; }
 .openings .eyebrow { color: var(--teal); }
